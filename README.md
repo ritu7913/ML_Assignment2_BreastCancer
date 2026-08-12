@@ -25,6 +25,7 @@ through an interactive Streamlit web app.
 
 ## c. GitHub Repository Link
 
+`https://github.com/ritu7913/ML_Assignment2_BreastCancer`
 
 ## d. Models Used
 
@@ -123,3 +124,4 @@ Each model can also be trained individually, e.g. `python model/logistic_regress
 
 ## Live Streamlit App
 
+`https://ml-assignment2-breast-cancer-classifier.streamlit.app/`
