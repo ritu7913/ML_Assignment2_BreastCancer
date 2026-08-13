@@ -34,13 +34,6 @@ above. Logistic Regression and kNN were trained on **standardized** features
 (`StandardScaler`); Decision Tree, Naive Bayes, and Random Forest were trained
 on raw features (scale-invariant models).
 
-> **Note on model count:** Section 1 of the assignment brief references
-> "6 ML models," but Section 2 explicitly lists only 5 named classifiers
-> (Logistic Regression, Decision Tree, kNN, Naive Bayes, Random Forest —
-> Ensemble). This was confirmed as a typo in the assignment document via
-> course support — 5 models is the correct and complete requirement. All 5
-> are implemented below.
-
 ### Comparison Table
 
 | ML Model Name | Accuracy | AUC | Precision | Recall | F1 | MCC |
